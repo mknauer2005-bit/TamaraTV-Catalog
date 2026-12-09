@@ -8,11 +8,11 @@
                                           "url":  "https://raw.githubusercontent.com/mknauer2005-bit/TamaraTV-Catalog/main/apk/TamaraTV-0.5.1.apk"
                                       },
                  "de.hometv.tv":  {
-                                      "version":  "0.3.0",
-                                      "versionCode":  3,
-                                      "size":  4259961,
-                                      "sha256":  "cb3cdb7a1d334ac7976ce5036745b74d763b795f3723b65032c8100a3f5304b6",
-                                      "url":  "https://raw.githubusercontent.com/mknauer2005-bit/TamaraTV-Catalog/main/apk/TamaraTV-Box-0.3.0.apk"
+                                      "version":  "0.4.0",
+                                      "versionCode":  4,
+                                      "size":  4329593,
+                                      "sha256":  "d5632d408dc75fca8b6678314075f4110ad376f493e384a3f086ff6cdf9186f4",
+                                      "url":  "https://raw.githubusercontent.com/mknauer2005-bit/TamaraTV-Catalog/main/apk/TamaraTV-Box-0.4.0.apk"
                                   }
              }
 }
