@@ -1,12 +1,12 @@
 {
     "apps":  {
-                 "de.hometv.remote":  {
-                                          "version":  "0.5.1",
-                                          "versionCode":  6,
-                                          "size":  4713378,
-                                          "sha256":  "b2f48d2735ad8a57724355a0ae8d23926636978e4f5eccafb5b09f824d14827a",
-                                          "url":  "https://raw.githubusercontent.com/mknauer2005-bit/TamaraTV-Catalog/main/apk/TamaraTV-0.5.1.apk"
-                                      },
+                 "de.hometv.remote": {
+  "version": "0.5.2",
+  "versionCode": 7,
+  "size": 4721570,
+  "sha256": "1381ab754278b03b4ffd57c94e51cc797b85c30ac148ddea0a31fa32ea1c69d3",
+  "url": "https://raw.githubusercontent.com/mknauer2005-bit/TamaraTV-Catalog/main/apk/TamaraTV-0.5.2.apk"
+},
                  "de.hometv.tv":  {
                                       "version":  "0.4.1",
                                       "versionCode":  5,
